@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+state.json
+*-state.json
+reports/
+live-reports/
+demo-before/
+demo-after/

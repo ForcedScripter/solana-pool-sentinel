@@ -1,0 +1,17 @@
+test_bad_attributes (test_dashboard.Dashboard.test_bad_attributes) ... ok
+test_escape (test_dashboard.Dashboard.test_escape) ... ok
+test_dedupe (test_sentinel.TestSentinel.test_dedupe) ... ok
+test_drop (test_sentinel.TestSentinel.test_drop) ... ok
+test_fixture_label (test_sentinel.TestSentinel.test_fixture_label) ... ok
+test_invalid_numbers (test_sentinel.TestSentinel.test_invalid_numbers) ... ok
+test_mode_isolation (test_sentinel.TestSentinel.test_mode_isolation) ... ok
+test_normal (test_sentinel.TestSentinel.test_normal) ... ok
+test_schema (test_sentinel.TestSentinel.test_schema) ... ok
+test_sell_and_turnover (test_sentinel.TestSentinel.test_sell_and_turnover) ... ok
+test_thin (test_sentinel.TestSentinel.test_thin) ... ok
+test_unknown (test_sentinel.TestSentinel.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK

@@ -1,0 +1,36 @@
+{
+  "data": [
+    {
+      "attributes": {
+        "address": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "name": "Synthetic Alpha",
+        "reserve_in_usd": 30000,
+        "volume_usd": {
+          "m5": 2000
+        },
+        "transactions": {
+          "m5": {
+            "buys": 15,
+            "sells": 15
+          }
+        }
+      }
+    },
+    {
+      "attributes": {
+        "address": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "name": "Synthetic Beta",
+        "reserve_in_usd": 22000,
+        "volume_usd": {
+          "m5": 2000
+        },
+        "transactions": {
+          "m5": {
+            "buys": 20,
+            "sells": 20
+          }
+        }
+      }
+    }
+  ]
+}

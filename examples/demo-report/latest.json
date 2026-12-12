@@ -1,0 +1,75 @@
+{
+  "mode": "fixture",
+  "observed_at": "2026-12-12T16:56:07.806957+00:00",
+  "data_provider": "Synthetic demo; CoinGecko-shaped schema",
+  "api_path": "/onchain/networks/solana/new_pools?page=1",
+  "skipped_records": 0,
+  "results": [
+    {
+      "address": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "name": "Synthetic Alpha",
+      "liquidity": 9000.0,
+      "volume_5m": 14000.0,
+      "buys_5m": 3.0,
+      "sells_5m": 37.0,
+      "previous_liquidity": 30000.0,
+      "previous_observed_at": "2026-12-12T16:56:05.540334+00:00",
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $9,000 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        },
+        {
+          "code": "LIQUIDITY_DROP",
+          "severity": 3,
+          "note": "Liquidity declined 70.0% between observations.",
+          "evidence_fields": [
+            "liquidity",
+            "previous_liquidity"
+          ]
+        },
+        {
+          "code": "HIGH_TURNOVER",
+          "severity": 1,
+          "note": "Five-minute volume is 1.56 times observed liquidity; investigate activity.",
+          "evidence_fields": [
+            "volume_5m",
+            "liquidity"
+          ]
+        },
+        {
+          "code": "SELL_IMBALANCE",
+          "severity": 2,
+          "note": "92% of 40 observed five-minute trades were sells.",
+          "evidence_fields": [
+            "buys_5m",
+            "sells_5m"
+          ]
+        }
+      ],
+      "unknowns": [
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "synthetic fixture (not real market data)"
+    },
+    {
+      "address": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+      "name": "Synthetic Beta",
+      "liquidity": 22000.0,
+      "volume_5m": 2000.0,
+      "buys_5m": 20.0,
+      "sells_5m": 20.0,
+      "previous_liquidity": 22000.0,
+      "previous_observed_at": "2026-12-12T16:56:05.540334+00:00",
+      "flags": [],
+      "unknowns": [
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "synthetic fixture (not real market data)"
+    }
+  ]
+}

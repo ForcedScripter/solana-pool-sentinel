@@ -1,5 +1,13 @@
 test_bad_attributes (test_dashboard.Dashboard.test_bad_attributes) ... ok
 test_escape (test_dashboard.Dashboard.test_escape) ... ok
+test_archive (test_scout.ScoutTests.test_archive) ... ok
+test_budget (test_scout.ScoutTests.test_budget) ... ok
+test_empty_feed (test_scout.ScoutTests.test_empty_feed) ... ok
+test_missing (test_scout.ScoutTests.test_missing) ... ok
+test_outlier (test_scout.ScoutTests.test_outlier) ... ok
+test_provider_boundary (test_scout.ScoutTests.test_provider_boundary) ... ok
+test_rotation (test_scout.ScoutTests.test_rotation) ... ok
+test_unavailable_followup (test_scout.ScoutTests.test_unavailable_followup) ... ok
 test_dedupe (test_sentinel.TestSentinel.test_dedupe) ... ok
 test_drop (test_sentinel.TestSentinel.test_drop) ... ok
 test_fixture_label (test_sentinel.TestSentinel.test_fixture_label) ... ok
@@ -12,6 +20,6 @@ test_thin (test_sentinel.TestSentinel.test_thin) ... ok
 test_unknown (test_sentinel.TestSentinel.test_unknown) ... ok
 
 ----------------------------------------------------------------------
-Ran 12 tests in 0.002s
+Ran 20 tests in 0.004s
 
 OK

@@ -1,0 +1,62 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Pool Sentinel • Solana</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#091110;color:#edf6f2;font:16px/1.45 Arial,sans-serif;--m:#a9f8be;--f:#ffab81;--s:#9bb2ab;--b:#283934}main{max-width:1490px;width:92%;margin:auto;padding:24px 0}
+header,nav,.line,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding-bottom:19px;border-bottom:1px solid var(--b);font-size:21px}i{display:inline-block;width:18px;height:18px;background:var(--m);transform:rotate(45deg);box-shadow:5px -5px #2a805a;margin:0 15px 0 5px}
+small,code,label{font:13px/1.6 monospace;color:var(--s)}h1,h2,p{margin:0}h1{font-size:clamp(30px,3vw,48px);letter-spacing:-1.6px}h2{font-size:24px}nav{margin:24px 0}
+button,a{font:inherit;color:var(--m);cursor:pointer}button{border:1px solid var(--b);border-radius:9px;background:#12221e;padding:10px 15px}button:hover,button:focus-visible{border-color:var(--m)}button.on{background:var(--m);color:#081b12}
+.stats,.grid,.pair{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:1fr 1.25fr;margin:18px 0}.pair{grid-template-columns:1fr 1fr}
+article,section{border:1px solid var(--b);border-radius:16px;padding:20px 24px;background:#101d1a;min-width:0}article b{font-size:34px;display:block;letter-spacing:-1px}article{padding:13px 20px}
+.hot{color:var(--f)}.mint{color:var(--m)}#list{overflow:auto;max-height:380px;scrollbar-width:thin;scrollbar-color:#39584c transparent}
+#list button{width:100%;display:flex;justify-content:space-between;text-align:left;gap:9px;align-items:center;padding:13px 12px;border-radius:9px;margin-bottom:6px;background:transparent;color:white;font:16px monospace}
+#list button.current{background:#1b362b;border-color:#69ad86}#list span{text-align:right}
+#filters{margin:15px 0;display:flex;gap:6px;flex-wrap:wrap}#filters button{font-size:14px;padding:7px 11px}
+#chart{margin:18px 0;background:#0a1512;padding:16px;border-radius:12px}.bar{display:grid;grid-template-columns:76px 1fr 105px;align-items:center;gap:10px;margin:10px 0}.bar b{text-align:right}.bar div{height:14px;background:#20332d;border-radius:4px}.bar em{display:block;height:100%;border-radius:4px;background:var(--m)}
+p{color:#c5d4ce;font-size:15px;margin-top:8px}.signal{border-bottom:1px solid var(--b);padding:10px 0}.signal b{color:var(--f);font-size:15px}footer{font-size:14px;color:var(--s)}a{text-underline-offset:4px}#evidence{margin-top:14px}pre{font:14px/1.5 monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--m)}[hidden]{display:none!important}
+@media(max-width:900px){.stats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}#list{max-height:205px}section{padding:15px}#list button{font-size:13px}.bar{grid-template-columns:55px 1fr 95px}}
+</style>
+<main><header><b><i></i>Pool Sentinel</b><small id="mode"></small><a href="https://github.com/ForcedScripter/solana-pool-sentinel">Source ↗</a></header>
+<nav><div><small id="time"></small><h1>Pool review</h1></div><div id="steps"><button id="first">01 &nbsp; Discovery</button> <button id="last">02 &nbsp; Follow-up</button></div></nav>
+<div class="stats" id="stats"></div><p id="warning"></p>
+<div class="grid"><section><div class="line"><h2>Review queue</h2><small>BY SEVERITY</small></div><div id="filters"></div><div id="list"></div></section>
+<section><div class="line"><h2 id="title"></h2><button id="toggle">View evidence</button></div><div id="detail"></div><div id="evidence" hidden></div></section></div>
+<footer><span id="credit"></span><span>Read-only monitoring · Signals do not establish fraud or safety.</span><button id="save">Export JSON ↓</button></footer></main>
+<script>
+const scans=/*DATA*/, el=id=>document.getElementById(id),money=x=>x==null?'Unknown':x.toLocaleString('en-US',{style:'currency',currency:'USD'}),utc=x=>x.slice(11,19)+' UTC'
+let r,filter,chosen
+const badge=p=>p.address.slice(0,8)+'…'+p.address.slice(-5)
+function select(i){
+ r=scans[i];filter='All';chosen=r.results[0]
+ el('steps').hidden=scans.length===1
+ el('first').className=i?'':'on';el('last').className=i?'on':''
+ el('mode').textContent='SOLANA  /  '+(scans.length===2?'ARCHIVED REPLAY':'SCAN SNAPSHOT')
+ el('time').textContent=r.observed_at.slice(0,10)+'   /   '+utc(r.observed_at)
+ el('credit').innerHTML='Data provided by <a href="https://www.coingecko.com/">CoinGecko</a>'+(r.provider==='public'?' via <a href="https://www.geckoterminal.com/">GeckoTerminal</a>':'')
+ el('stats').innerHTML=[['POOLS SCANNED',r.results.length],['FOLLOW-UPS',r.results.filter(p=>p.endpoint.includes('/multi/')).length],['DROPS ≥ 25%',r.results.filter(p=>p.flags.some(f=>f.code==='LIQUIDITY_DROP')).length],['NEXT WATCHLIST',r.watch.length]].map(([k,v],j)=>'<article><small>'+k+'</small><b class="'+(j===2&&v?'hot':'mint')+'">'+v+'</b></article>').join('')
+ el('warning').textContent=r.errors.join(' ')+(r.missed.length?' Missing follow-ups: '+r.missed.length:'')
+ draw()
+}
+function draw(){
+ el('filters').replaceChildren();el('list').replaceChildren()
+ for(let k of ['All','Investigate','Recheck','Observe','Watchlist']){
+ let a=r.results.filter(p=>k==='All'||p.action===k||k==='Watchlist'&&r.watch.includes(p.address))
+ if(!a.length)continue
+ let b=document.createElement('button');b.textContent=k+' '+a.length;b.className=filter===k?'on':'';b.onclick=()=>{filter=k;chosen=a[0];draw();el('list').scrollTop=0};el('filters').append(b)
+ if(filter!==k)continue
+ for(let p of a){
+ let t=document.createElement('button')
+ t.innerHTML='<div>'+badge(p)+'<br><small class="'+(p.flags.length?'hot':'mint')+'">'+p.action+' · '+p.flags.length+' signals</small></div><span>'+money(p.liquidity)+'<br><small>'+(r.watch.includes(p.address)?'◆ WATCH':'LIQUIDITY')+'</small></span>'
+ t.className=chosen===p?'current':'';t.onclick=()=>{chosen=p;draw()};el('list').append(t)
+ }}
+ let p=chosen,l=p.liquidity,a=p.previous_liquidity,d=a&&l!=null?(l/a-1)*100:null
+ el('title').textContent=badge(p);el('evidence').hidden=true;el('detail').hidden=false;el('toggle').textContent='View evidence'
+ let bar=(name,x)=>'<div class="bar"><small>'+name+'</small><div><em style="width:'+100*(x||0)/Math.max(a,l,.01)+'%;background:'+(name==='Latest'&&d<=-25?'var(--f)':'var(--m)')+'"></em></div><b>'+money(x)+'</b></div>'
+ el('detail').innerHTML='<div id="chart"><div class="line"><small>POOL LIQUIDITY / USD</small><b class="'+(d<=-25?'hot':'mint')+'">'+(d===null?'No comparison':(d>0?'+':'')+d.toFixed(1)+'%')+'</b></div>'+bar('Prior',a)+bar('Latest',l)+'</div><div class="pair"><div><small>VOLUME / 5 MIN</small><h2>'+money(p.volume_5m)+'</h2></div><div><small>BUYS / SELLS · 5 MIN</small><h2>'+(p.buys_5m??'—')+' / '+(p.sells_5m??'—')+'</h2></div></div>'+p.flags.map(f=>'<div class="signal"><b>'+f.code.replaceAll('_',' ')+'</b><p>'+f.note+'</p></div>').join('')+'<p>Unknowns · '+p.unknowns.join(', ')+'</p>'
+ el('evidence').innerHTML='<a href="'+p.source+'">Open pool ↗</a> &nbsp; <a href="'+p.endpoint+'">Query endpoint ↗</a><pre></pre><small>Endpoint links request current data. Export JSON for this observation.</small>'
+ el('evidence').querySelector('pre').textContent=JSON.stringify({address:p.address,observed:r.observed_at,prior:p.previous_observed_at,prior_usd:a,reserve_in_usd:l,volume_usd_m5:p.volume_5m,buys_m5:p.buys_5m,sells_m5:p.sells_5m,relative_volume_z:p.relative_volume_z,queued:r.watch.includes(p.address)},null,2)
+}
+el('first').onclick=()=>select(0);el('last').onclick=()=>select(1)
+el('toggle').onclick=()=>{let e=el('evidence');e.hidden=!e.hidden;el('detail').hidden=!e.hidden;el('toggle').textContent=e.hidden?'View evidence':'Back to signals'}
+el('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(r,null,2)],{type:'application/json'}));a.download='sentinel.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+select(scans.length-1)
+</script></html>

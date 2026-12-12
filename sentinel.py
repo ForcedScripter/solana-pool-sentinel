@@ -9,6 +9,7 @@ PATH='/onchain/networks/solana/new_pools?page=1'
 
 def now(): return dt.datetime.now(dt.timezone.utc).isoformat()
 def num(v):
+    if isinstance(v,bool): return None
     try:
         x=float(v)
         return x if math.isfinite(x) and x>=0 else None
@@ -42,8 +43,9 @@ def normalize(item):
     if not isinstance(a,dict): return None
     address=a.get('address')
     if not isinstance(address,str) or not re.fullmatch(r'[1-9A-HJ-NP-Za-km-z]{32,44}',address): return None
-    tx=(a.get('transactions') or {}).get('m5') or {}
-    return {'address':address,'name':str(a.get('name') or address)[:100], 'liquidity':num(a.get('reserve_in_usd')), 'volume_5m':num((a.get('volume_usd') or {}).get('m5')), 'buys_5m':num(tx.get('buys')), 'sells_5m':num(tx.get('sells'))}
+    def mapping(x): return x if isinstance(x,dict) else {}
+    tx=mapping(mapping(a.get('transactions')).get('m5'))
+    return {'address':address,'name':str(a.get('name') or address)[:100], 'liquidity':num(a.get('reserve_in_usd')), 'volume_5m':num(mapping(a.get('volume_usd')).get('m5')), 'buys_5m':num(tx.get('buys')), 'sells_5m':num(tx.get('sells'))}
 
 def assess(pool, previous=None, minimum=10000):
     flags=[]; gaps=[]; l=pool['liquidity']; v=pool['volume_5m']; b=pool['buys_5m']; s=pool['sells_5m']

@@ -1,0 +1,712 @@
+{
+  "mode": "live",
+  "observed_at": "2026-12-12T17:06:06.641665+00:00",
+  "data_provider": "Data provided by CoinGecko via GeckoTerminal https://www.geckoterminal.com/",
+  "api_path": "/networks/solana/new_pools?page=1",
+  "skipped_records": 0,
+  "results": [
+    {
+      "address": "3SRUKPmuV5w9SAazZMLfujDREQmgaYgytCP8oJAwaXQ3",
+      "name": "3SRUKPmu\u2026waXQ3",
+      "liquidity": 35.8541,
+      "volume_5m": 299.9015676913,
+      "buys_5m": 47.0,
+      "sells_5m": 41.0,
+      "previous_liquidity": 146.0767,
+      "previous_observed_at": "2026-12-12T17:04:53.586500+00:00",
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $36 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        },
+        {
+          "code": "LIQUIDITY_DROP",
+          "severity": 3,
+          "note": "Liquidity declined 75.5% between observations.",
+          "evidence_fields": [
+            "liquidity",
+            "previous_liquidity"
+          ]
+        },
+        {
+          "code": "HIGH_TURNOVER",
+          "severity": 1,
+          "note": "Five-minute volume is 8.36 times observed liquidity; investigate activity.",
+          "evidence_fields": [
+            "volume_5m",
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/3SRUKPmuV5w9SAazZMLfujDREQmgaYgytCP8oJAwaXQ3",
+      "relative_volume_z": 0.6820280975046569,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/3SRUKPmuV5w9SAazZMLfujDREQmgaYgytCP8oJAwaXQ3,4ZHfsN2JYhpF3z2B1uQBixS6p3cFtvA6r5KDR9procK9,HqCQjkJzPteRBPdHRZZAin1DxrpS6ZZTfJAdTqrZNTJh,3VFWHC2ETtrQaKMctwsyQyNVQSajtArtvYi1E8PkkRAg,4EB4ffAFYRZu99WHEX2WoAJiyKEiivRo6WLfSHWGpg4K",
+      "action": "Investigate"
+    },
+    {
+      "address": "4ZHfsN2JYhpF3z2B1uQBixS6p3cFtvA6r5KDR9procK9",
+      "name": "4ZHfsN2J\u2026rocK9",
+      "liquidity": 2580.3637,
+      "volume_5m": 4275.3376155772,
+      "buys_5m": 82.0,
+      "sells_5m": 102.0,
+      "previous_liquidity": 2782.4989,
+      "previous_observed_at": "2026-12-12T17:04:53.586500+00:00",
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $2,580 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        },
+        {
+          "code": "HIGH_TURNOVER",
+          "severity": 1,
+          "note": "Five-minute volume is 1.66 times observed liquidity; investigate activity.",
+          "evidence_fields": [
+            "volume_5m",
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/4ZHfsN2JYhpF3z2B1uQBixS6p3cFtvA6r5KDR9procK9",
+      "relative_volume_z": 1.5506740706917135,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/3SRUKPmuV5w9SAazZMLfujDREQmgaYgytCP8oJAwaXQ3,4ZHfsN2JYhpF3z2B1uQBixS6p3cFtvA6r5KDR9procK9,HqCQjkJzPteRBPdHRZZAin1DxrpS6ZZTfJAdTqrZNTJh,3VFWHC2ETtrQaKMctwsyQyNVQSajtArtvYi1E8PkkRAg,4EB4ffAFYRZu99WHEX2WoAJiyKEiivRo6WLfSHWGpg4K",
+      "action": "Investigate"
+    },
+    {
+      "address": "HqCQjkJzPteRBPdHRZZAin1DxrpS6ZZTfJAdTqrZNTJh",
+      "name": "HqCQjkJz\u2026ZNTJh",
+      "liquidity": 1638.829,
+      "volume_5m": 2155.2716361009,
+      "buys_5m": 23.0,
+      "sells_5m": 29.0,
+      "previous_liquidity": 1672.9331,
+      "previous_observed_at": "2026-12-12T17:04:53.586500+00:00",
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $1,639 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        },
+        {
+          "code": "HIGH_TURNOVER",
+          "severity": 1,
+          "note": "Five-minute volume is 1.32 times observed liquidity; investigate activity.",
+          "evidence_fields": [
+            "volume_5m",
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/HqCQjkJzPteRBPdHRZZAin1DxrpS6ZZTfJAdTqrZNTJh",
+      "relative_volume_z": 1.3265743737652134,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/3SRUKPmuV5w9SAazZMLfujDREQmgaYgytCP8oJAwaXQ3,4ZHfsN2JYhpF3z2B1uQBixS6p3cFtvA6r5KDR9procK9,HqCQjkJzPteRBPdHRZZAin1DxrpS6ZZTfJAdTqrZNTJh,3VFWHC2ETtrQaKMctwsyQyNVQSajtArtvYi1E8PkkRAg,4EB4ffAFYRZu99WHEX2WoAJiyKEiivRo6WLfSHWGpg4K",
+      "action": "Investigate"
+    },
+    {
+      "address": "2R5F5J6aAEd93CNXPL2YcvGV7PyNCJxQ3ozcyW9kQ4QL",
+      "name": "2R5F5J6a\u2026kQ4QL",
+      "liquidity": 1144.0772,
+      "volume_5m": 36.4463096798,
+      "buys_5m": 4.0,
+      "sells_5m": 4.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $1,144 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/2R5F5J6aAEd93CNXPL2YcvGV7PyNCJxQ3ozcyW9kQ4QL",
+      "relative_volume_z": 0.0,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "2dHQicaLBk9BnLPb78LdVmMj75YfBj4vGKSCoHHTLNFp",
+      "name": "2dHQicaL\u2026TLNFp",
+      "liquidity": 1960.7128,
+      "volume_5m": 8.0144930187,
+      "buys_5m": 4.0,
+      "sells_5m": 1.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $1,961 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/2dHQicaLBk9BnLPb78LdVmMj75YfBj4vGKSCoHHTLNFp",
+      "relative_volume_z": -0.4660830621651857,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "3Qa2keR4HLy33WbvdGSdyyKkXQGsocXTDrbkbkZnRaXq",
+      "name": "3Qa2keR4\u2026nRaXq",
+      "liquidity": 1709.65315544635,
+      "volume_5m": 14.9987123153,
+      "buys_5m": 2.0,
+      "sells_5m": 1.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $1,710 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/3Qa2keR4HLy33WbvdGSdyyKkXQGsocXTDrbkbkZnRaXq",
+      "relative_volume_z": -0.27832602054076266,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "3UALusHajYqctY3ZKvKjTWcRWhku3bNmFAZ7Rer7GGzA",
+      "name": "3UALusHa\u20267GGzA",
+      "liquidity": 987.3334,
+      "volume_5m": 20.2961240644,
+      "buys_5m": 5.0,
+      "sells_5m": 3.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $987 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/3UALusHajYqctY3ZKvKjTWcRWhku3bNmFAZ7Rer7GGzA",
+      "relative_volume_z": -0.18471602739301496,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "3VFWHC2ETtrQaKMctwsyQyNVQSajtArtvYi1E8PkkRAg",
+      "name": "3VFWHC2E\u2026kkRAg",
+      "liquidity": 4428.9854,
+      "volume_5m": 632.3066481909,
+      "buys_5m": 10.0,
+      "sells_5m": 7.0,
+      "previous_liquidity": 4324.17144000804,
+      "previous_observed_at": "2026-12-12T17:04:53.586500+00:00",
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $4,429 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/3VFWHC2ETtrQaKMctwsyQyNVQSajtArtvYi1E8PkkRAg",
+      "relative_volume_z": 0.9255868032104086,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/3SRUKPmuV5w9SAazZMLfujDREQmgaYgytCP8oJAwaXQ3,4ZHfsN2JYhpF3z2B1uQBixS6p3cFtvA6r5KDR9procK9,HqCQjkJzPteRBPdHRZZAin1DxrpS6ZZTfJAdTqrZNTJh,3VFWHC2ETtrQaKMctwsyQyNVQSajtArtvYi1E8PkkRAg,4EB4ffAFYRZu99WHEX2WoAJiyKEiivRo6WLfSHWGpg4K",
+      "action": "Investigate"
+    },
+    {
+      "address": "3VdYML17aPxteNGxDXxzybnKszVxEP5kv1EdWDYS6R7q",
+      "name": "3VdYML17\u2026S6R7q",
+      "liquidity": 1128.8208,
+      "volume_5m": 9.0521072758,
+      "buys_5m": 3.0,
+      "sells_5m": 4.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $1,129 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/3VdYML17aPxteNGxDXxzybnKszVxEP5kv1EdWDYS6R7q",
+      "relative_volume_z": -0.4304254262945113,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "3bcXehvcPCJrzSxdMT6sEXepZCywrZ727TstQbavuen9",
+      "name": "3bcXehvc\u2026vuen9",
+      "liquidity": 2522.51891769948,
+      "volume_5m": 488.0226473223,
+      "buys_5m": 6.0,
+      "sells_5m": 4.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $2,523 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/3bcXehvcPCJrzSxdMT6sEXepZCywrZ727TstQbavuen9",
+      "relative_volume_z": 0.8409677197071036,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "3rmdPnV4SZqXF48C3UgdSVZwKSigMBs8KLn3MWFNvuEN",
+      "name": "3rmdPnV4\u2026NvuEN",
+      "liquidity": 1428.96594729725,
+      "volume_5m": 9.1110284427,
+      "buys_5m": 3.0,
+      "sells_5m": 2.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $1,429 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/3rmdPnV4SZqXF48C3UgdSVZwKSigMBs8KLn3MWFNvuEN",
+      "relative_volume_z": -0.4285126019345599,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "4EB4ffAFYRZu99WHEX2WoAJiyKEiivRo6WLfSHWGpg4K",
+      "name": "4EB4ffAF\u2026Gpg4K",
+      "liquidity": 0.0,
+      "volume_5m": 0.02883533807,
+      "buys_5m": 1.0,
+      "sells_5m": 0.0,
+      "previous_liquidity": 0.0,
+      "previous_observed_at": "2026-12-12T17:04:53.586500+00:00",
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $0 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/4EB4ffAFYRZu99WHEX2WoAJiyKEiivRo6WLfSHWGpg4K",
+      "relative_volume_z": -1.1764318055651426,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/3SRUKPmuV5w9SAazZMLfujDREQmgaYgytCP8oJAwaXQ3,4ZHfsN2JYhpF3z2B1uQBixS6p3cFtvA6r5KDR9procK9,HqCQjkJzPteRBPdHRZZAin1DxrpS6ZZTfJAdTqrZNTJh,3VFWHC2ETtrQaKMctwsyQyNVQSajtArtvYi1E8PkkRAg,4EB4ffAFYRZu99WHEX2WoAJiyKEiivRo6WLfSHWGpg4K",
+      "action": "Investigate"
+    },
+    {
+      "address": "7khHgEQJg2Ky78bfvQQnanqFmA5vFhGd6RHyH9ztLzXp",
+      "name": "7khHgEQJ\u2026tLzXp",
+      "liquidity": 44.739697513399,
+      "volume_5m": 3.3106183971,
+      "buys_5m": 9.0,
+      "sells_5m": 0.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $45 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/7khHgEQJg2Ky78bfvQQnanqFmA5vFhGd6RHyH9ztLzXp",
+      "relative_volume_z": -0.7075408044084096,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "Ar1fXnKjhDUfrEB2QYreLJoYtd8qU9AwMKzf8cw4yNb",
+      "name": "Ar1fXnKj\u2026w4yNb",
+      "liquidity": 508.9338,
+      "volume_5m": 3.7686588906,
+      "buys_5m": 3.0,
+      "sells_5m": 4.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $509 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/Ar1fXnKjhDUfrEB2QYreLJoYtd8qU9AwMKzf8cw4yNb",
+      "relative_volume_z": -0.67449,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "BncCxbjMPbZAYYa24t16E1FtGJt5KTsJ7KuUSY5inWVB",
+      "name": "BncCxbjM\u2026inWVB",
+      "liquidity": 1617.28817458217,
+      "volume_5m": 20.1970995284,
+      "buys_5m": 3.0,
+      "sells_5m": 0.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $1,617 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/BncCxbjMPbZAYYa24t16E1FtGJt5KTsJ7KuUSY5inWVB",
+      "relative_volume_z": -0.18624143011012334,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "DK5L3xyjTnZzoMXTTPk1TjurwGspR9cJ6BqZwEazzrtu",
+      "name": "DK5L3xyj\u2026zzrtu",
+      "liquidity": 1732.9818,
+      "volume_5m": 720.5773259098,
+      "buys_5m": 15.0,
+      "sells_5m": 13.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $1,733 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/DK5L3xyjTnZzoMXTTPk1TjurwGspR9cJ6BqZwEazzrtu",
+      "relative_volume_z": 0.9682929646541181,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "EERrnrkweJQZrq9vsGy6sHnxsawF2MyV5dwKpt8YnM8X",
+      "name": "EERrnrkw\u2026YnM8X",
+      "liquidity": 868.2896,
+      "volume_5m": 62.9632071983,
+      "buys_5m": 2.0,
+      "sells_5m": 3.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $868 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/EERrnrkweJQZrq9vsGy6sHnxsawF2MyV5dwKpt8YnM8X",
+      "relative_volume_z": 0.1752301585156303,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "EmoeNRkGWb6mN3WgVNeiWEHWBYL5KXEz2zRnhW1qGGPb",
+      "name": "EmoeNRkG\u2026qGGPb",
+      "liquidity": 1286.0029,
+      "volume_5m": 1.9912405604,
+      "buys_5m": 1.0,
+      "sells_5m": 0.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $1,286 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/EmoeNRkGWb6mN3WgVNeiWEHWBYL5KXEz2zRnhW1qGGPb",
+      "relative_volume_z": -0.8271297454174832,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "GD7xYRSpB66C8EBCciSSLJGZic1M5cazcMcZv49kB4nn",
+      "name": "GD7xYRSp\u2026kB4nn",
+      "liquidity": 0.094355654703907,
+      "volume_5m": 0.08038558528,
+      "buys_5m": 2.0,
+      "sells_5m": 0.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $0 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/GD7xYRSpB66C8EBCciSSLJGZic1M5cazcMcZv49kB4nn",
+      "relative_volume_z": -1.1604304871051199,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "GV6dQAGd9zTqupe2EyP4ZCmi9mFXT1sp623zqQ56VRMK",
+      "name": "GV6dQAGd\u20266VRMK",
+      "liquidity": 2511.8666,
+      "volume_5m": 95.9595492396,
+      "buys_5m": 1.0,
+      "sells_5m": 0.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [
+        {
+          "code": "THIN_LIQUIDITY",
+          "severity": 2,
+          "note": "Observed liquidity $2,512 below configured $10,000 threshold.",
+          "evidence_fields": [
+            "liquidity"
+          ]
+        }
+      ],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/GV6dQAGd9zTqupe2EyP4ZCmi9mFXT1sp623zqQ56VRMK",
+      "relative_volume_z": 0.31137749418568006,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Investigate"
+    },
+    {
+      "address": "2FfRyQEGtYBzrKrRU4NSQiTN95V23QeEQrpf2obBeV9M",
+      "name": "2FfRyQEG\u2026BeV9M",
+      "liquidity": 10561.2213,
+      "volume_5m": 351.9838554451,
+      "buys_5m": 18.0,
+      "sells_5m": 1.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/2FfRyQEGtYBzrKrRU4NSQiTN95V23QeEQrpf2obBeV9M",
+      "relative_volume_z": 0.7342761299304432,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Observe"
+    },
+    {
+      "address": "2b6p9CkzbKxzCC4vF198zrGAZXceirNZoq8X4mAQAUze",
+      "name": "2b6p9Ckz\u2026QAUze",
+      "liquidity": null,
+      "volume_5m": 4.9784393302,
+      "buys_5m": 1.0,
+      "sells_5m": 0.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [],
+      "unknowns": [
+        "liquidity unavailable",
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/2b6p9CkzbKxzCC4vF198zrGAZXceirNZoq8X4mAQAUze",
+      "relative_volume_z": -0.6004919146980426,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Recheck"
+    },
+    {
+      "address": "2nva9hTiiE7Z4AQ33PPqwX8Ri2t619UsivapADEKvYvf",
+      "name": "2nva9hTi\u2026KvYvf",
+      "liquidity": 11825.6625379519,
+      "volume_5m": 116.536208029,
+      "buys_5m": 6.0,
+      "sells_5m": 0.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/2nva9hTiiE7Z4AQ33PPqwX8Ri2t619UsivapADEKvYvf",
+      "relative_volume_z": 0.3743649842107161,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Observe"
+    },
+    {
+      "address": "6VkvZcUdmtNYHGWcyoeALjJSeyyMNCmdn96nyiu7kyyJ",
+      "name": "6VkvZcUd\u20267kyyJ",
+      "liquidity": 12297.285,
+      "volume_5m": 6339.6873151008,
+      "buys_5m": 84.0,
+      "sells_5m": 33.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/6VkvZcUdmtNYHGWcyoeALjJSeyyMNCmdn96nyiu7kyyJ",
+      "relative_volume_z": 1.679589767525145,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Observe"
+    },
+    {
+      "address": "6uuGNNKfYb8K2cTC94yWYQwCKLa88PvTny4s4FysUZz8",
+      "name": "6uuGNNKf\u2026sUZz8",
+      "liquidity": 75952.6713740498,
+      "volume_5m": 247.3158069352,
+      "buys_5m": 8.0,
+      "sells_5m": 0.0,
+      "previous_liquidity": null,
+      "previous_observed_at": null,
+      "flags": [],
+      "unknowns": [
+        "no comparable prior liquidity observation",
+        "mint/freeze authority and holder concentration not assessed"
+      ],
+      "source": "https://www.geckoterminal.com/solana/pools/6uuGNNKfYb8K2cTC94yWYQwCKLa88PvTny4s4FysUZz8",
+      "relative_volume_z": 0.6191619410301626,
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "action": "Observe"
+    }
+  ],
+  "provider": "public",
+  "watch": [
+    "3SRUKPmuV5w9SAazZMLfujDREQmgaYgytCP8oJAwaXQ3",
+    "4ZHfsN2JYhpF3z2B1uQBixS6p3cFtvA6r5KDR9procK9",
+    "HqCQjkJzPteRBPdHRZZAin1DxrpS6ZZTfJAdTqrZNTJh",
+    "2R5F5J6aAEd93CNXPL2YcvGV7PyNCJxQ3ozcyW9kQ4QL",
+    "2dHQicaLBk9BnLPb78LdVmMj75YfBj4vGKSCoHHTLNFp"
+  ],
+  "missed": [],
+  "errors": [],
+  "cohort": {
+    "count": 25,
+    "median_log": 3.6229081651826176,
+    "mad_log": 2.0608430548243297
+  }
+}

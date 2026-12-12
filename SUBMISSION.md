@@ -1,5 +1,5 @@
-# Solana Pool Sentinel | AI Agents
+Pool Sentinel keeps a Solana pool under observation after it disappears from the discovery feed. It selects up to five addresses, retrieves missing pools in one batch and ranks liquidity and activity signals with auditable evidence.
 
-Solana Pool Sentinel helps pool operators decide which new liquidity pools to investigate first. It polls CoinGecko’s Solana new-pools endpoint, compares reserves across observations and ranks pools by severity and signal count. Expand an alert to inspect liquidity, volume, trade counts and gaps in the evidence. JSON and Markdown reports support downstream workflows.
+In two public GeckoTerminal scans 73 seconds apart, all five watched pools rotated off page one. The follow-up recovered all five and found a 75.5% reserve decline in one small pool. Open Discovery, Watchlist, then Follow-up and View evidence to check the arithmetic. The replay is archived. Run python scout.py for fresh observations.
 
-The offline replay demonstrates a 70% liquidity decline alongside an unchanged control pool. Both are synthetic. Authenticated API access has not been verified. This AI-assisted build uses deterministic rules and never signs transactions.
+Built with AI assistance. Decisions use explicit policy rules and robust statistics. Public GeckoTerminal integration tested. CoinGecko Demo and Pro adapters included but unverified.

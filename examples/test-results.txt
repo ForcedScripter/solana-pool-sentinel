@@ -1,5 +1,6 @@
 test_bad_attributes (test_dashboard.Dashboard.test_bad_attributes) ... ok
 test_escape (test_dashboard.Dashboard.test_escape) ... ok
+test_pro_transport_and_rotation (test_provider.ProviderTests.test_pro_transport_and_rotation) ... ok
 test_archive (test_scout.ScoutTests.test_archive) ... ok
 test_budget (test_scout.ScoutTests.test_budget) ... ok
 test_empty_feed (test_scout.ScoutTests.test_empty_feed) ... ok
@@ -20,6 +21,6 @@ test_thin (test_sentinel.TestSentinel.test_thin) ... ok
 test_unknown (test_sentinel.TestSentinel.test_unknown) ... ok
 
 ----------------------------------------------------------------------
-Ran 20 tests in 0.004s
+Ran 21 tests in 0.005s
 
 OK

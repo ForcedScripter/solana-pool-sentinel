@@ -1,0 +1,14 @@
+{
+  "network": "solana",
+  "provider": "CoinGecko Pro API",
+  "source": "https://www.coingecko.com/",
+  "first_scan_utc": "2026-12-12T17:23:56.197539+00:00",
+  "first_scan_count": 20,
+  "watch_count": 5,
+  "second_scan_utc": "2026-12-12T17:25:15.198123+00:00",
+  "second_scan_count": 25,
+  "batch_matches": 5,
+  "missing": 0,
+  "discovery_path": "/onchain/networks/solana/new_pools?page=1",
+  "batch_path": "/onchain/networks/solana/pools/multi/{addresses}"
+}
